@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -367,14 +369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurar-um-ambiente-de-desenvolvimento.html" class="md-nav__link">
+      <a href="configuracao-de-um-ambiente-de-trabalho.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Configurar um ambiente de desenvolvimento
+    3. Configuração de um ambiente de trabalho
   
 
     
@@ -421,14 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="resolver-os-tres-problemas-com-o-chatgpt.html" class="md-nav__link">
+      <a href="resolucao-dos-tres-problemas-com-o-chatgpt.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Resolver os três problemas com o ChatGPT
+    5. Resolução dos três problemas com o ChatGPT
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="resolucao-das-tres-questoes-com-o-grok.html" class="md-nav__link">
+      <a href="resolucao-dos-tres-problemas-com-o-grok.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Resolução das três questões com o Grok
+    6. Resolução dos três problemas com o Grok
   
 
     
@@ -475,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="resolucao-das-tres-questoes-com-o-claudeai.html" class="md-nav__link">
+      <a href="resolucao-dos-tres-problemas-com-o-claudeai.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Resolução das três questões com o ClaudeAI
+    7. Resolução dos três problemas com o ClaudeAI
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="resolucao-dos-tres-problemas-com-o-mistralai.html" class="md-nav__link">
+      <a href="resolucao-dos-tres-problemas-com-mistralai.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Resolução dos três problemas com o MistralAI
+    8. Resolução dos três problemas com MistralAI
   
 
     
@@ -529,14 +531,14 @@
   
   
     <li class="md-nav__item">
-      <a href="resolucao-das-tres-questoes-com-o-deepseek.html" class="md-nav__link">
+      <a href="resolucao-dos-tres-problemas-com-o-deepseek.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Resolução das três questões com o DeepSeek
+    9. Resolução dos três problemas com o DeepSeek
   
 
     
@@ -621,17 +623,17 @@
 
 
 <h1 id="1-introducao">1. <span style="color: #0f4761">Introdução</span></h1>
-<p>O PDF deste documento está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDOeb7rgWblTIw9syN_RRabAZfBaCJvDOAgB3AlMEJHDkQ?e=51BfeX">AQUI</a>|.</p>
-<p>Os exemplos deste documento estão disponíveis |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCJKzPOuuxPQoeYTmiWgRfEAfUA0rFUrI6zbBnqddwzLiE?e=Bco5rd">AQUI</a>|.</p>
-<p>Aqui, propomos revisitar um problema apresentado em 2020 no curso [<a href="https://stahe.github.io/pt-python-flask-sept-2020/"><u><span style="color: #0563c1">python3-flask-2020</span></u></a>]. Esse curso baseava-se num cálculo simplificado de impostos para o ano de 2019. Foi desenvolvido um script em Python para resolver o problema, que foi posteriormente adaptado em várias versões (18) até que o cálculo de impostos fosse implementado numa aplicação web MVC.</p>
-<p>Aqui, pretendemos demonstrar que o script inicial de cálculo de impostos pode agora ser gerado por ferramentas de IA (Inteligência Artificial). Utilizámos sete ferramentas: ChatGPT, Grok, Gemini, MistralAI, DeepSeek, ClaudeAI e Perplexity. Existem outras.</p>
-<p>Este documento não requer necessariamente conhecimento da linguagem Python. As sete ferramentas devem gerar um script Python que inclua inicialmente 11 testes unitários e, eventualmente, 25 testes. Basta carregar este código num ambiente de desenvolvimento Python, executá-lo e verificar se os testes são aprovados. O código gerado pode então ser considerado «provavelmente correto». Os utilizadores de Python irão analisar o código mais de perto e notar que os scripts Python gerados estão, em geral, muito bem escritos.</p>
-<p>Além disso, este documento mostra que as ferramentas de IA utilizadas são bastante fáceis de usar e que a interação entre o utilizador (você) e a ferramenta de IA não difere da interação entre um professor e um aluno.</p>
-<p>Este documento foi escrito em setembro de 2025. A IA está a evoluir rapidamente e é possível que as capturas de ecrã abaixo se tornem rapidamente obsoletas. Se fizer as mesmas perguntas que constam neste documento, é muito provável que obtenha respostas diferentes das aqui fornecidas. Basta seguir o processo para refinar as suas instruções, aqui apresentado, para ajudar a IA.</p>
-<p>Pode descarregar o código e os ficheiros para este tutorial em: [<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCJKzPOuuxPQoeYTmiWgRfEAfUA0rFUrI6zbBnqddwzLiE?e=Bco5rd"><u><span style="color: #0563c1">Gerar um script Python com ferramentas de IA</span></u></a>]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006470000042267BF5F4A.png" width="484" height="319" style="display:inline-block; margin:4px;width:12.801cm;height:8.428cm;" class="odt-zoomable" data-zoom-src="images/10000000000006470000042267BF5F4A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p>O PDF deste documento está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDOeb7rgWblTIw9syN_RRabAZfBaCJvDOAgB3AlMEJHDkQ?e=DbzLDt">AQUI</a>|.</p>
+<p>Os exemplos do documento estão disponíveis |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCJKzPOuuxPQoeYTmiWgRfEAfUA0rFUrI6zbBnqddwzLiE?e=ZY4EJr">AQUI</a>|.</p>
+<p>Propomos aqui retomar um problema apresentado em 2020 no curso [python3-flask-2020]. Esse curso tinha como base um cálculo simplificado de impostos para o ano de 2019. Foi desenvolvido um script em Python para resolver o problema, que foi posteriormente adaptado em várias versões (18), até integrar o cálculo do imposto numa aplicação web MVC.</p>
+<p>Propomos aqui demonstrar que o script inicial para o cálculo do imposto pode agora ser gerado por ferramentas de IA (Inteligência Artificial). Foram utilizadas sete ferramentas: ChatGPT, Grok, Gemini, MistralAI, DeepSeek, ClaudeAI e Perplexity. Existem outras.</p>
+<p>O documento não requer necessariamente o conhecimento da linguagem Python. As sete ferramentas devem gerar um script Python que inclua, inicialmente, 11 testes unitários e, por fim, 25 testes. Basta carregar este código num ambiente de trabalho Python, executá-lo e verificar se os testes são bem-sucedidos. Depois, este código gerado pode ser considerado «provavelmente correto». O utilizador de Python irá interessar-se mais pelo código. Perceberá então que os scripts Python gerados são, em geral, muito bem escritos.</p>
+<p>Além disso, este documento mostra que as ferramentas IA utilizadas são bastante fáceis de usar e que a interação entre o utilizador (você) e a ferramenta IA não difere daquela que um professor teria com o seu aluno/estudante.</p>
+<p>Este documento foi escrito em setembro de 2025. O IA evolui rapidamente e é possível que as capturas de ecrã que se seguem fiquem rapidamente obsoletas. Se fizer as mesmas perguntas que constam no documento, é muito provável que obtenha respostas diferentes das aqui apresentadas. Basta seguir o processo de aperfeiçoamento das suas instruções, aqui apresentado, para ajudar o IA.</p>
+<p>Pode descarregar os códigos e ficheiros deste tutorial na seguinte morada: [<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCJKzPOuuxPQoeYTmiWgRfEAfUA0rFUrI6zbBnqddwzLiE?e=ZY4EJr">AQUI</a>]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006470000042267BF5F4A.png" width="484" height="319" style="display:inline-block; margin:4px;width:12.801cm;height:8.43cm;" class="odt-zoomable" data-zoom-src="images/10000000000006470000042267BF5F4A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000614000001879A2B7D9E.png" width="465" height="117" style="display:inline-block; margin:4px;width:12.3cm;height:3.09cm;" class="odt-zoomable" data-zoom-src="images/1000000000000614000001879A2B7D9E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000614000001879A2B7D9E.png" width="465" height="117" style="display:inline-block; margin:4px;width:12.3cm;height:3.09cm;" class="odt-zoomable" data-zoom-src="images/1000000000000614000001879A2B7D9E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 
 
